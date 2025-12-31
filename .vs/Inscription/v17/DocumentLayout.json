@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\Inscription\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\mappers\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\mappers\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\viewmodels\\user\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\viewmodels\\user\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\respositories\\userrespsitory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\respositories\\userrespsitory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\respositories\\iuserrespsitorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\respositories\\iuserrespsitorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|c:\\users\\dell\\source\\repos\\inscription\\inscription\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0ACEE8DF-DA37-49F3-B812-AE6D3D1DBEE1}|Inscription\\Inscription.csproj|solutionrelative:inscription\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Program.cs",
+              "RelativeDocumentMoniker": "Inscription\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Program.cs",
+              "RelativeToolTip": "Inscription\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:06:50.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRespsitory.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Respositories\\UserRespsitory.cs",
+              "RelativeDocumentMoniker": "Inscription\\Respositories\\UserRespsitory.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Respositories\\UserRespsitory.cs",
+              "RelativeToolTip": "Inscription\\Respositories\\UserRespsitory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:57:11.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Inscription\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Inscription\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:22:11.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Inscription\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Models\\User.cs",
+              "RelativeToolTip": "Inscription\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:32:16.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\ViewModels\\user\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "Inscription\\ViewModels\\user\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\ViewModels\\user\\RegisterVM.cs",
+              "RelativeToolTip": "Inscription\\ViewModels\\user\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:35:01.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserMapper.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Mappers\\UserMapper.cs",
+              "RelativeDocumentMoniker": "Inscription\\Mappers\\UserMapper.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Mappers\\UserMapper.cs",
+              "RelativeToolTip": "Inscription\\Mappers\\UserMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:49:32.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserRespsitorycs.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Respositories\\IUserRespsitorycs.cs",
+              "RelativeDocumentMoniker": "Inscription\\Respositories\\IUserRespsitorycs.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\Respositories\\IUserRespsitorycs.cs",
+              "RelativeToolTip": "Inscription\\Respositories\\IUserRespsitorycs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:09:12.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\appsettings.json",
+              "RelativeDocumentMoniker": "Inscription\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Inscription\\Inscription\\appsettings.json",
+              "RelativeToolTip": "Inscription\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T10:54:57.641Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
